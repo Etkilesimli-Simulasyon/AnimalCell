@@ -6,7 +6,7 @@
 <html lang="tr">
 <head>
   <meta charset="utf-8" />
-  <title>EBA | WebGL</title>
+  <title>EBA | Cell</title>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <link rel="shortcut icon" href="TemplateData/favicon.ico" />
   <link rel="stylesheet" href="TemplateData/style.css" />
@@ -89,7 +89,7 @@
     const buildUrl = canvas.dataset.build || 'Build';
 
     /* === Loader script yolu === */
-    const loaderUrl = buildUrl + '/deneme.loader.js';
+    const loaderUrl = buildUrl + '/deneme5.loader.js';
 
     /* === 9:16 — Canvas’ı pencereye sığdır (letterbox/pillarbox) === */
     function fit9x16() {
@@ -118,9 +118,9 @@
 
     /* === Unity config === */
     const config = {
-      dataUrl:      buildUrl + '/deneme.data.unityweb',
-      frameworkUrl: buildUrl + '/deneme.framework.js.unityweb',
-      codeUrl:      buildUrl + '/deneme.wasm.unityweb',
+      dataUrl:      buildUrl + '/deneme5.data.unityweb',
+      frameworkUrl: buildUrl + '/deneme5.framework.js.unityweb',
+      codeUrl:      buildUrl + '/deneme5.wasm.unityweb',
       decompressionFallback: true,
       companyName:  'DefaultCompany',
       productName:  'EBA',
